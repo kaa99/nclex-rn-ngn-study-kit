@@ -28,7 +28,7 @@ An open-source, high-yield study kit for the **Next Generation NCLEX-RN (NGN)** 
 | **Partial Credit Scoring** | **+/− Scoring** on Select-All-That-Apply (SATA): +1 correct, −1 incorrect (floored at 0) |
 | **Pass / Fail Rule** | 95% confidence interval rule above/below passing logit standard |
 
-Estimate your CAT pass readiness and NGN +/- partial-credit score using the [NCLEX-RN Pass Readiness Calculator](https://freepracticetest.org/exams/nclex-rn/score-calculator).
+Test your CAT readiness and NGN +/- partial-credit accuracy using the [NCLEX-RN Timed Mock Tests](https://freepracticetest.org/exams/nclex-rn/mock-test).
 
 ---
 
